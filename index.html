@@ -3,15 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home Page</title>
+  <meta name="description" content="Conheça os serviços, profissionais e horários da Clínica Vida.">
+  <title>Clínica Vida | Cuidado e bem-estar</title>
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <main>
-    <h1>Welcome</h1>
-    <p>Olá, José! Você tem 33 anos.</p>
-    <p>Aprenda mais sobre desenvolvimento web com
-      <a href="https://learn.microsoft.com/aspnet/core">a documentação do ASP.NET Core</a>.
-    </p>
+  <header>
+    <div class="cabecalho">
+      <a class="marca" href="#inicio">Clínica Vida</a>
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#horarios">Horários</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="destaque">
+      <h1>Cuidado próximo, saúde em primeiro lugar.</h1>
+      <p>Na Clínica Vida, reunimos profissionais e atendimento acolhedor para cuidar de você em todas as fases da vida.</p>
+    </section>
+
+    <section class="secao" id="especialidades">
+      <h2>Nossas especialidades</h2>
+      <div class="grade-cards">
+        <article class="card">
+          <h3>Clínica geral</h3>
+          <p>Acompanhamento de rotina, prevenção e orientação para sua saúde.</p>
+        </article>
+        <article class="card">
+          <h3>Cardiologia</h3>
+          <p>Atenção à saúde do coração com cuidado individualizado.</p>
+        </article>
+        <article class="card">
+          <h3>Dermatologia</h3>
+          <p>Cuidados com a saúde da pele, cabelos e unhas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao" id="horarios">
+      <h2>Horários de atendimento</h2>
+      <div class="tabela-container">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Dia</th>
+              <th scope="col">Horário</th>
+              <th scope="col">Atendimento</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Segunda a sexta</td>
+              <td>08h às 18h</td>
+              <td>Consultas agendadas</td>
+            </tr>
+            <tr>
+              <td>Sábado</td>
+              <td>08h às 12h</td>
+              <td>Clínica geral</td>
+            </tr>
+            <tr>
+              <td>Domingo</td>
+              <td>Fechado</td>
+              <td>Sem atendimento</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
   </main>
+
+  <footer id="contato">
+    <div class="rodape-conteudo">
+      <strong>Clínica Vida</strong>
+      <p>Rua da Saúde, 100 — Centro</p>
+      <p>Telefone: (11) 0000-0000</p>
+      <p>&copy; 2026 Clínica Vida. Todos os direitos reservados.</p>
+    </div>
+  </footer>
 </body>
 </html>
